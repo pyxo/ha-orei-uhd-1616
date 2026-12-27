@@ -1,0 +1,16 @@
+{
+  "domain": "orei_uhd_1616",
+  "name": "OREI UHD-1616 HDMI Matrix",
+  "categories": ["media_entertainment.tv_streaming"],
+  "codeowners": ["@pyxo"],
+  "config_flow": true,
+  "connectivity": ["network", "serial"],
+  "dependencies": ["usb"],
+  "documentation": "https://github.com/pyxo/ha-orei-uhd-1616",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/pyxo/ha-orei-uhd-1616/issues",
+  "loggers": ["custom_components.orei_uhd_1616"],
+  "requirements": [],
+  "version": "0.1.0"
+}

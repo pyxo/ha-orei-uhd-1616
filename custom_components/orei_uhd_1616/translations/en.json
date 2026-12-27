@@ -1,0 +1,333 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "How is the matrix connected?",
+        "menu_options": {
+          "network": "Network",
+          "serial": "Serial port (RS-232)"
+        }
+      },
+      "network": {
+        "title": "Connect over the network",
+        "description": "Home Assistant checks that a {model} answers at this address.",
+        "data": {
+          "host": "IP address or hostname",
+          "port": "Port"
+        },
+        "data_description": {
+          "host": "For example 192.168.1.100 or matrix.example.com. The front panel shows the IP address under MENU.",
+          "port": "8000 unless you changed the TCP/IP port on the matrix."
+        }
+      },
+      "serial": {
+        "title": "Connect over serial",
+        "description": "Home Assistant checks that a {model} answers on this port, and saves a path to it that stays the same after a restart.",
+        "data": {
+          "device": "Serial port",
+          "baudrate": "Baud rate"
+        },
+        "data_description": {
+          "device": "The port or adapter that the RS-232 cable is plugged into.",
+          "baudrate": "115200 unless you changed it on the matrix."
+        }
+      },
+      "inputs": {
+        "title": "Name the inputs",
+        "description": "These names are the sources you pick from. Each must be different. Clear a field to go back to its default name.",
+        "data": {
+          "input_1": "Input 1",
+          "input_2": "Input 2",
+          "input_3": "Input 3",
+          "input_4": "Input 4",
+          "input_5": "Input 5",
+          "input_6": "Input 6",
+          "input_7": "Input 7",
+          "input_8": "Input 8",
+          "input_9": "Input 9",
+          "input_10": "Input 10",
+          "input_11": "Input 11",
+          "input_12": "Input 12",
+          "input_13": "Input 13",
+          "input_14": "Input 14",
+          "input_15": "Input 15",
+          "input_16": "Input 16"
+        }
+      },
+      "outputs": {
+        "title": "Name the outputs",
+        "description": "Each output becomes a media player with this name. Clear a field to go back to its default name.",
+        "data": {
+          "output_1": "Output 1",
+          "output_2": "Output 2",
+          "output_3": "Output 3",
+          "output_4": "Output 4",
+          "output_5": "Output 5",
+          "output_6": "Output 6",
+          "output_7": "Output 7",
+          "output_8": "Output 8",
+          "output_9": "Output 9",
+          "output_10": "Output 10",
+          "output_11": "Output 11",
+          "output_12": "Output 12",
+          "output_13": "Output 13",
+          "output_14": "Output 14",
+          "output_15": "Output 15",
+          "output_16": "Output 16"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the connection",
+        "menu_options": {
+          "network": "Network",
+          "serial": "Serial port (RS-232)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The matrix did not answer. Check the connection settings, and that the matrix has power.",
+      "wrong_model": "This is not a {model}. It answered \"r type!\" with: {reply}",
+      "duplicate_name": "Another input already has this name."
+    },
+    "abort": {
+      "already_configured": "This matrix is already set up.",
+      "different_matrix": "A different matrix answers there.",
+      "reconfigure_successful": "The connection was changed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Name the inputs",
+        "description": "These names are the sources you pick from. Each must be different. Clear a field to go back to its default name.",
+        "data": {
+          "input_1": "Input 1",
+          "input_2": "Input 2",
+          "input_3": "Input 3",
+          "input_4": "Input 4",
+          "input_5": "Input 5",
+          "input_6": "Input 6",
+          "input_7": "Input 7",
+          "input_8": "Input 8",
+          "input_9": "Input 9",
+          "input_10": "Input 10",
+          "input_11": "Input 11",
+          "input_12": "Input 12",
+          "input_13": "Input 13",
+          "input_14": "Input 14",
+          "input_15": "Input 15",
+          "input_16": "Input 16"
+        }
+      },
+      "outputs": {
+        "title": "Name the outputs",
+        "description": "Each output becomes a media player with this name. Clear a field to go back to its default name.",
+        "data": {
+          "output_1": "Output 1",
+          "output_2": "Output 2",
+          "output_3": "Output 3",
+          "output_4": "Output 4",
+          "output_5": "Output 5",
+          "output_6": "Output 6",
+          "output_7": "Output 7",
+          "output_8": "Output 8",
+          "output_9": "Output 9",
+          "output_10": "Output 10",
+          "output_11": "Output 11",
+          "output_12": "Output 12",
+          "output_13": "Output 13",
+          "output_14": "Output 14",
+          "output_15": "Output 15",
+          "output_16": "Output 16"
+        }
+      }
+    },
+    "error": {
+      "duplicate_name": "Another input already has this name."
+    }
+  },
+  "entity": {
+    "button": {
+      "network_reboot": {
+        "name": "Restart network"
+      },
+      "factory_reset": {
+        "name": "Factory reset"
+      },
+      "recall_preset": {
+        "name": "Recall preset {preset}"
+      },
+      "save_preset": {
+        "name": "Save preset {preset}"
+      },
+      "clear_preset": {
+        "name": "Clear preset {preset}"
+      }
+    },
+    "remote": {
+      "cec": {
+        "name": "CEC"
+      }
+    },
+    "select": {
+      "edid": {
+        "name": "EDID"
+      },
+      "scaler": {
+        "name": "Scaler mode",
+        "state": {
+          "bypass": "Bypass",
+          "4k_to_1080p": "4K to 1080p",
+          "auto": "Auto"
+        }
+      },
+      "lcd": {
+        "name": "Front display",
+        "state": {
+          "off": "Off",
+          "always_on": "Always on",
+          "15s": "15 seconds",
+          "30s": "30 seconds",
+          "60s": "60 seconds"
+        }
+      }
+    },
+    "sensor": {
+      "ip_mode": {
+        "name": "IP mode"
+      },
+      "ip_address": {
+        "name": "IP address"
+      },
+      "subnet_mask": {
+        "name": "Subnet mask"
+      },
+      "gateway": {
+        "name": "Gateway"
+      },
+      "tcp_port": {
+        "name": "TCP port"
+      },
+      "telnet_port": {
+        "name": "Telnet port"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      },
+      "beep": {
+        "name": "Beep"
+      },
+      "lock": {
+        "name": "Front panel lock"
+      },
+      "stream": {
+        "name": "Video output"
+      },
+      "arc": {
+        "name": "ARC"
+      }
+    }
+  },
+  "selector": {
+    "ip_mode": {
+      "options": {
+        "static": "Static",
+        "dhcp": "DHCP"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Send command",
+      "description": "Sends any command from the manual and returns the reply.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Matrix",
+          "description": "Only needed when you have more than one."
+        },
+        "command": {
+          "name": "Command",
+          "description": "The command, ending in an exclamation mark."
+        }
+      }
+    },
+    "route_all": {
+      "name": "Route input to all outputs",
+      "description": "Shows one input on every output with a single command.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Matrix",
+          "description": "Only needed when you have more than one."
+        },
+        "input": {
+          "name": "Input",
+          "description": "Input number."
+        }
+      }
+    },
+    "get_preset": {
+      "name": "Get preset",
+      "description": "Returns the routes stored in a preset.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Matrix",
+          "description": "Only needed when you have more than one."
+        },
+        "preset": {
+          "name": "Preset",
+          "description": "Preset number."
+        }
+      }
+    },
+    "get_edid_data": {
+      "name": "Get EDID data",
+      "description": "Returns the raw EDID of the display on an output.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Matrix",
+          "description": "Only needed when you have more than one."
+        },
+        "output": {
+          "name": "Output",
+          "description": "Output number."
+        }
+      }
+    },
+    "set_network": {
+      "name": "Set network",
+      "description": "Stores network settings on the matrix. They apply after you press Restart network. If the address or port changes, then use Reconfigure on the integration.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Matrix",
+          "description": "Only needed when you have more than one."
+        },
+        "ip_mode": {
+          "name": "IP mode",
+          "description": "Static or DHCP. Fixed addresses are refused while DHCP is on."
+        },
+        "ip_address": {
+          "name": "IP address",
+          "description": "New fixed address."
+        },
+        "subnet_mask": {
+          "name": "Subnet mask",
+          "description": "New subnet mask."
+        },
+        "gateway": {
+          "name": "Gateway",
+          "description": "New gateway."
+        },
+        "tcp_port": {
+          "name": "TCP port",
+          "description": "The port this integration uses."
+        },
+        "telnet_port": {
+          "name": "Telnet port",
+          "description": "The Telnet port."
+        }
+      }
+    }
+  }
+}

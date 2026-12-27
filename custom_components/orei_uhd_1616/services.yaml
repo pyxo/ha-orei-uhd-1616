@@ -1,0 +1,59 @@
+send_command:
+  fields:
+    config_entry_id: &entry
+      selector:
+        config_entry:
+          integration: orei_uhd_1616
+    command:
+      required: true
+      example: "r status!"
+      selector:
+        text:
+
+route_all:
+  fields:
+    config_entry_id: *entry
+    input: &port
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 16
+          mode: box
+
+get_preset:
+  fields:
+    config_entry_id: *entry
+    preset:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+
+get_edid_data:
+  fields:
+    config_entry_id: *entry
+    output: *port
+
+set_network:
+  fields:
+    config_entry_id: *entry
+    ip_mode:
+      selector:
+        select:
+          options: ["static", "dhcp"]
+          translation_key: ip_mode
+    ip_address: &address
+      selector:
+        text:
+    subnet_mask: *address
+    gateway: *address
+    tcp_port: &tcp
+      selector:
+        number:
+          min: 1
+          max: 65535
+          mode: box
+    telnet_port: *tcp

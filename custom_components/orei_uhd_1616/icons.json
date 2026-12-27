@@ -1,0 +1,83 @@
+{
+  "entity": {
+    "button": {
+      "network_reboot": {
+        "default": "mdi:lan-pending"
+      },
+      "factory_reset": {
+        "default": "mdi:factory"
+      },
+      "recall_preset": {
+        "default": "mdi:playlist-play"
+      },
+      "save_preset": {
+        "default": "mdi:content-save"
+      },
+      "clear_preset": {
+        "default": "mdi:playlist-remove"
+      }
+    },
+    "select": {
+      "edid": {
+        "default": "mdi:monitor-screenshot"
+      },
+      "scaler": {
+        "default": "mdi:image-size-select-large"
+      },
+      "lcd": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "sensor": {
+      "ip_mode": {
+        "default": "mdi:ip-network"
+      },
+      "ip_address": {
+        "default": "mdi:ip-network"
+      },
+      "subnet_mask": {
+        "default": "mdi:ip-network"
+      },
+      "gateway": {
+        "default": "mdi:ip-network"
+      },
+      "tcp_port": {
+        "default": "mdi:ip-network"
+      },
+      "telnet_port": {
+        "default": "mdi:ip-network"
+      }
+    },
+    "switch": {
+      "beep": {
+        "default": "mdi:volume-high"
+      },
+      "lock": {
+        "default": "mdi:lock"
+      },
+      "stream": {
+        "default": "mdi:video"
+      },
+      "arc": {
+        "default": "mdi:audio-input-rca"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "service": "mdi:console"
+    },
+    "route_all": {
+      "service": "mdi:video-switch"
+    },
+    "get_preset": {
+      "service": "mdi:playlist-check"
+    },
+    "get_edid_data": {
+      "service": "mdi:monitor-screenshot"
+    },
+    "set_network": {
+      "service": "mdi:ip-network"
+    }
+  }
+}
