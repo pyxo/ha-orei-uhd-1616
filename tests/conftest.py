@@ -3,8 +3,8 @@
 from unittest.mock import patch
 
 import pytest
-import pytest_socket
 from pytest_homeassistant.common import MockConfigEntry
+import pytest_socket
 
 from custom_components.orei_uhd_1616.const import DOMAIN
 
