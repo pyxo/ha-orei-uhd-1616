@@ -12,5 +12,5 @@
   "issue_tracker": "https://github.com/pyxo/ha-orei-uhd-1616/issues",
   "loggers": ["custom_components.orei_uhd_1616"],
   "requirements": [],
-  "version": "0.1.0"
+  "version": "1.0.0"
 }
