@@ -2,7 +2,7 @@
 
 Control an [OREI UHD-1616](https://support.orei.com/hc/en-us/articles/41705342331671) 16x16 HDMI matrix from Home Assistant, over your network or a serial cable. Everything runs locally.
 
-> **Status:** written from the UHD-1616 manual and tested against a simulated matrix. It has not been confirmed on real hardware yet.
+> **Status:** in use on a real UHD-1616. Not every command has been tried on hardware, so please [report](https://github.com/pyxo/ha-orei-uhd-1616/issues) anything that does not work.
 
 ## Install
 
